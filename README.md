@@ -27,7 +27,7 @@ An **interactive Streamlit application** for designing and optimizing multi-vari
 
 ### Installation
 
-```bash
+
 # Clone the repository
 git clone <your-repo-url>
 cd taguchi-experiment-optimizer
@@ -50,12 +50,14 @@ streamlit run frontend/app.py
 - Analyze: Get optimal settings and sensitivity analysis
 - Refine: Use suggested experiments for iterative optimization
 - Export: Download full experiment history as CSV
+
 # Example Use Cases
 - Machine Learning: Hyperparameter tuning for models
 - Manufacturing: Process optimization for yield/quality
 - Chemistry: Reaction condition optimization
 - A/B Testing: Parameter optimization for conversion rates
-# Project Structure:
+
+# Project Structure
 taguchi-experiment-optimizer/
 ├── frontend/
 │   └── app.py              # Main Streamlit application
